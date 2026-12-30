@@ -1,6 +1,6 @@
 # Comunicar uma falha de segurança
 
-Escreve para assistsiie@duck.com. Não abras um tema público: assim há tempo para corrigir antes de a falha ser conhecida.
+Escreve para **assistsiie@duck.com**. Não abras um tema público: assim há tempo para corrigir antes de a falha ser conhecida.
 
 **Diz-me:** a versão do assistente (está no topo do painel), a página do SIIE em que estavas, o que esperavas e o que aconteceu.
 
