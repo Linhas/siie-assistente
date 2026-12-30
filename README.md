@@ -2,7 +2,7 @@
 
 Extensão do Chrome, gratuita e não oficial, que ajuda dirigentes a preparar a secção e os Censos no SIIE sem repetir o mesmo formulário para cada pessoa.
 
-**Estado:** em avaliação. Pode não vir a ser aceite e, nesse caso, não será disponibilizada. Ainda não está na Chrome Web Store.
+**Estado:** em avaliação. Pode não vir a ser aceite se causar entropia no sistema e, nesse caso, não será disponibilizada. Ainda não está na Chrome Web Store.
 
 ## O que faz (versão 7.8)
 
@@ -41,4 +41,4 @@ Se não tiver a certeza de que um registo ficou gravado, para e avisa. Não repe
 
 O código não está aqui. Vai dentro da extensão, onde qualquer pessoa o pode ler depois de a instalar.
 
-Não escrevas aqui nomes, NIN nem outros dados de pessoas. Este repositório é público. Ferramenta feita por uma voluntária, sem ligação ao Corpo Nacional de Escutas.
+Não escrever aqui nomes, NIN nem outros dados de pessoas. Este repositório é público. Ferramenta sem ligação ao Corpo Nacional de Escutas, disponibilizada.
