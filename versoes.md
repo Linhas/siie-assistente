@@ -6,6 +6,8 @@ Nenhuma versão está ainda na Chrome Web Store. Foram todas feitas em dezembro 
 
 | Versão | O principal |
 |---|---|
+| **7.9** | Em Ano e equipas, as dúvidas passam a aparecer num cartão: duas pessoas com o mesmo nome, ou um registo que não se sabe se ficou gravado. Se alguém estiver mais do que uma vez na lista, avisa e não grava |
+| **7.8.1** | Trabalha com um agrupamento de cada vez. Com outro perfil, não lê a lista de pessoas e diz que perfil escolher |
 | **7.8** | Atividades passa a ter separador próprio. "Fichas" passa a chamar-se **Elementos**. O assistente abre a secção ou o agrupamento por ti, no separador certo |
 | **7.7** | Textos mais claros e passos que dizem se gravam. Minimizar deixa só uma barra pequena. As reuniões dizem para que Censos contam e não propõem datas futuras. "Copiar sem nomes" leva também o resultado de Conferir. Depois de um erro ao gravar, volta a gravar só um registo |
 | **7.6** | Desenho novo: um passo aceso de cada vez, e avisos com cor, forma e palavra. Botão para não aceitar o uso dos dados |

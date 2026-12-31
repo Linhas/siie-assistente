@@ -4,7 +4,7 @@ Extensão do Chrome, gratuita e não oficial, que ajuda dirigentes a preparar a 
 
 **Estado:** em avaliação. Pode não vir a ser aceite e, nesse caso, não será disponibilizada. Ainda não está na Chrome Web Store.
 
-## O que faz (versão 7.8)
+## O que faz (versão 7.9)
 
 | Separador | Para que serve | Grava no SIIE? |
 |---|---|---|
