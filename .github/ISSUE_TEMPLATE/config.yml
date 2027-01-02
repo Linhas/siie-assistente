@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Comunicar uma falha de segurança em privado
+    url: https://github.com/Linhas/siie-assistente/security/advisories/new
+    about: Usa o formulário privado do GitHub se houver risco de abuso, acesso indevido ou exposição de dados.
+  - name: Pedir apoio por correio eletrónico
+    url: https://github.com/Linhas/siie-assistente/blob/main/SECURITY.md#apoio-individual
+    about: Consulta o contacto para dúvidas, erros e gravações por confirmar. Não envies dados reais.

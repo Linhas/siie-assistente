@@ -1,0 +1,61 @@
+name: Melhorar a acessibilidade da documentação
+description: Indica uma dificuldade de leitura ou navegação nas páginas públicas do projeto.
+title: "[Acessibilidade] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Esta sugestão fica pública, incluindo o título e os comentários.**
+
+        Descreve a página e a dificuldade, sem indicar dados pessoais ou informações de saúde. Não incluas capturas de ecrã, ficheiros, ligações do SIIE ou mensagens de erro.
+
+        Para erros ou dúvidas individuais, [pede apoio em privado](https://github.com/Linhas/siie-assistente/blob/main/SECURITY.md#apoio-individual).
+        Se houver risco de abuso ou exposição de dados, [comunica a falha em privado](https://github.com/Linhas/siie-assistente/security/advisories/new).
+  - type: dropdown
+    id: pagina
+    attributes:
+      label: Em que página encontraste a dificuldade?
+      options:
+        - Apresentação no GitHub (README)
+        - Página do projeto
+        - Política de privacidade
+        - Segurança e apoio
+        - Direitos de autor
+        - Histórico de versões
+        - Formulários de sugestões
+    validations:
+      required: true
+  - type: dropdown
+    id: tema
+    attributes:
+      label: O que dificulta a consulta?
+      options:
+        - Títulos ou ordem da informação
+        - Tamanho do texto, contraste ou ampliação
+        - Ligações ou navegação com o teclado
+        - Leitura de tabelas ou listas
+        - Descrições de imagens
+        - Outra dificuldade de leitura ou navegação
+    validations:
+      required: true
+  - type: input
+    id: dificuldade
+    attributes:
+      label: Em que parte da página surge a dificuldade e o que acontece?
+      description: Basta descrever o que é difícil encontrar, ler ou usar.
+      placeholder: Na tabela dos separadores, a última coluna fica cortada quando amplio o texto.
+    validations:
+      required: true
+  - type: input
+    id: sugestao
+    attributes:
+      label: Que alteração ajudaria?
+      description: Podes deixar este campo em branco.
+      placeholder: Apresentar também as tarefas numa lista por separador.
+  - type: checkboxes
+    id: confirmar
+    attributes:
+      label: Antes de publicar
+      options:
+        - label: Revi o título e a sugestão. Não incluí dados pessoais, anexos nem pormenores de falhas de segurança.
+          required: true

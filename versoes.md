@@ -1,11 +1,12 @@
 # Versões
 
-Nenhuma versão está ainda na Chrome Web Store. Foram todas feitas em dezembro de 2026 e testadas num SIIE fictício, com dados inventados.
+Na Chrome Web Store, só para as pessoas convidadas a testar. Foram todas testadas num SIIE fictício, com dados inventados.
 
 ## O que mudou em cada uma
 
 | Versão | O principal |
 |---|---|
+| **7.10** | Tem em conta o perfil que escolheste no SIIE: diz o que não podes abrir e como resolver. Elementos abre com uma pergunta, e um botão por secção com quantas pessoas tem. Em Atividades, encontra e abre as inscrições do agrupamento, primeiro as do núcleo, da região e as nacionais. Em Elementos, um filtro mostra só o que bloqueia os Censos, e as propostas de datas distinguem-se melhor. Os Censos acompanham-te quando voltas atrás. Os nomes dos botões vêm a negrito |
 | **7.9** | Em Ano e equipas, as dúvidas passam a aparecer num cartão: duas pessoas com o mesmo nome, ou um registo que não se sabe se ficou gravado. Se alguém estiver mais do que uma vez na lista, avisa e não grava |
 | **7.8.1** | Trabalha com um agrupamento de cada vez. Com outro perfil, não lê a lista de pessoas e diz que perfil escolher |
 | **7.8** | Atividades passa a ter separador próprio. "Fichas" passa a chamar-se **Elementos**. O assistente abre a secção ou o agrupamento por ti, no separador certo |

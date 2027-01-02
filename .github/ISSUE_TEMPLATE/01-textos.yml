@@ -1,0 +1,50 @@
+name: Melhorar um texto
+description: Sugere uma correção ou uma instrução mais clara em português de Portugal.
+title: "[Texto] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Esta sugestão fica pública, incluindo o título e os comentários.**
+
+        Usa apenas exemplos inventados. Não incluas nomes, números de associado (NIN), contactos, imagens, ficheiros, ligações do SIIE ou mensagens de erro.
+
+        Para erros ou dúvidas individuais, [pede apoio em privado](https://github.com/Linhas/siie-assistente/blob/main/SECURITY.md#apoio-individual).
+        Se houver risco de abuso ou exposição de dados, [comunica a falha em privado](https://github.com/Linhas/siie-assistente/security/advisories/new).
+  - type: dropdown
+    id: local
+    attributes:
+      label: Onde aparece o texto?
+      options:
+        - Apresentação no GitHub (README)
+        - Página do projeto
+        - Instruções do assistente
+        - Política de privacidade
+        - Segurança e apoio
+        - Direitos de autor
+        - Histórico de versões
+    validations:
+      required: true
+  - type: input
+    id: referencia
+    attributes:
+      label: Que título, expressão ou instrução queres melhorar?
+      description: Identifica a secção ou escreve apenas uma expressão genérica. Não copies conteúdo do SIIE nem do painel do assistente, que podem ter nomes.
+      placeholder: A primeira referência a NIN na ajuda.
+    validations:
+      required: true
+  - type: input
+    id: sugestao
+    attributes:
+      label: Como tornarias o texto mais claro?
+      description: Podes descrever a melhoria ou propor uma frase tua.
+      placeholder: Escrever «número de associado (NIN)» na primeira ocorrência.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmar
+    attributes:
+      label: Antes de publicar
+      options:
+        - label: Revi o título e a sugestão. Não incluí dados pessoais, anexos nem pormenores de falhas de segurança.
+          required: true
